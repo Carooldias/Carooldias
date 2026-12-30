@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120" viewBox="0 0 800 120" role="img" aria-labelledby="t">
+<title id="t">5 years in QA, 1 year in test automation with Playwright, 5 QA roles, 2 main client sectors: healthcare and energy</title>
+<style>
+.b{fill:#f6f8fa;stroke:#d0d7de}.n{fill:#1a7f37;font:700 34px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.l{fill:#424a53;font:14px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.d{stroke:#d0d7de}
+@media (prefers-color-scheme:dark){.b{fill:#161b22;stroke:#30363d}.n{fill:#3fb950}.l{fill:#c9d1d9}.d{stroke:#30363d}}
+</style>
+<rect class="b" x=".5" y=".5" width="799" height="119" rx="8"/>
+<path class="d" d="M200 24V96M400 24V96M600 24V96"/>
+<g text-anchor="middle">
+<text class="n" x="100" y="58">5</text><text class="l" x="100" y="86">years in QA</text>
+<text class="n" x="300" y="58">1</text><text class="l" x="300" y="86">year with Playwright</text>
+<text class="n" x="500" y="58">5</text><text class="l" x="500" y="86">QA roles</text>
+<text class="n" x="700" y="58">2</text><text class="l" x="700" y="86">sectors: health, energy</text>
+</g></svg>
